@@ -46,7 +46,7 @@ jobs:
 
     env:
       PYTHONDONTWRITEBYTECODE: "1"
-      TARGET_DATE_RAW: "20261203"
+      TARGET_DATE_RAW: "20261223"
       DAYS_VAL: "2"
 
     steps:
