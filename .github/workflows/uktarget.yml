@@ -1,8 +1,7 @@
 name: UK TARGET DATE
 
 on:
-  schedule:
-    - cron: '0 */2 * * *'   # runs every 4 hours
+    # runs every 4 hours
   workflow_dispatch:
 
 # Prevent overlapping runs
