@@ -1,8 +1,7 @@
 name: GCC COUNTRIES TARGET DATE (Saudi, Bahrain, Oman, UAE)
 
 on:
-  schedule:
-    - cron: '*/40 * * * *'   # Runs every 40 minutes
+   # Runs every 40 minutes
   workflow_dispatch:          # Allows manual trigger with custom target date
 
 # Prevent overlapping runs
@@ -31,7 +30,7 @@ jobs:
           - name: UAE
             repo: thetextmail007/uae
             script: uae.py
-        date: ["20261106"]
+        date: ["20261224"]
 
     env:
       PYTHONDONTWRITEBYTECODE: "1"
